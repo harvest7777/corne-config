@@ -84,20 +84,6 @@
         };
     };
 
-    // Vertical same-finger combos: top + home row key under it. A same-finger
-    // bigram (e.g. "write", "true") releases the first key before pressing the
-    // second, so it never overlaps and can't trigger these.
-    combos {
-        compatible = "zmk,combos";
-
-        lpar { key-positions = <4 16>; bindings = <&kp LPAR>; layers = <0>; timeout-ms = <40>; };  // P/T
-        lbkt { key-positions = <3 15>; bindings = <&kp LBKT>; layers = <0>; timeout-ms = <40>; };  // F/S
-        lbrc { key-positions = <2 14>; bindings = <&kp LBRC>; layers = <0>; timeout-ms = <40>; };  // W/R
-        rpar { key-positions = <7 19>; bindings = <&kp RPAR>; layers = <0>; timeout-ms = <40>; };  // L/N
-        rbkt { key-positions = <8 20>; bindings = <&kp RBKT>; layers = <0>; timeout-ms = <40>; };  // U/E
-        rbrc { key-positions = <9 21>; bindings = <&kp RBRC>; layers = <0>; timeout-ms = <40>; };  // Y/I
-    };
-
     keymap {
         compatible = "zmk,keymap";
 
