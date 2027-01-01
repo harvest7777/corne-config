@@ -82,6 +82,38 @@
 
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
+
+        eq: equal_only {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp EQUAL>, <&kp EQUAL>;
+
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        grv: grave_only {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp GRAVE>, <&kp GRAVE>;
+
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        bsl: backslash_only {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp BACKSLASH>, <&kp BACKSLASH>;
+
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        mns: minus_only {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp MINUS>, <&kp MINUS>;
+
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
     };
 
     keymap {
@@ -100,8 +132,8 @@
         math {
             bindings = <
 &trans  &kp N1           &kp N2         &kp N3     &kp N4      &kp N5           &kp N6     &kp N7          &kp N8        &kp N9      &kp N0     &trans
-&trans  &kp EXCLAMATION  &kp AT_SIGN    &kp HASH   &kp DOLLAR  &kp PERCENT      &kp CARET  &kp AMPERSAND   &kp ASTERISK  &kp EQUAL   &kp GRAVE  &trans
-&trans  &kp TILDE        &kp BACKSLASH  &kp MINUS  &kp PLUS    &kp KP_DIVIDE    &kp PIPE   &kp UNDERSCORE  &kp COMMA     &kp PERIOD  &trans     &trans
+&trans  &kp EXCLAMATION  &kp AT_SIGN    &kp HASH   &kp DOLLAR  &kp PERCENT      &kp CARET  &kp AMPERSAND   &kp ASTERISK  &eq         &grv       &trans
+&trans  &kp TILDE        &bsl           &mns       &kp PLUS    &kp KP_DIVIDE    &kp PIPE   &kp UNDERSCORE  &kp COMMA     &kp PERIOD  &trans     &trans
                                         &trans     &kp SPACE   &trans           &trans     &trans          &trans
             >;
         };
